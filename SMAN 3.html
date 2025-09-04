@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMA NEGERI 3 MBD</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .hero-section {
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('papan.jpeg');
+            background-size: cover;
+            background-position: center;
+        }
+        
+        .program-card:hover {
+            transform: translateY(-5px);
+            transition: transform 0.3s ease;
+        }
+        
+        .gallery-item {
+            transition: transform 0.3s ease;
+        }
+        
+        .gallery-item:hover {
+            transform: scale(1.05);
+        }
+        
+        .teacher-card:hover .teacher-overlay {
+            opacity: 1;
+        }
+    </style>
+</head>
+<body class="font-sans bg-gray-50">
+    <!-- Header & Navigation -->
+    <header class="bg-white shadow-md fixed w-full top-0 z-50">
+        <nav class="container mx-auto px-6 py-4">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center">
+                    <div class="w-12 h-12 bg-blue-600 rounded-full flex items-center justify-center text-white font-bold text-xl mr-3">
+                        S<span class="text-yellow-400">N</span>
+                    </div>
+                    <span class="text-2xl font-bold text-blue-800">SMA NEGERI 3 MBD</span>
+                </div>
+                
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="text-gray-700 hover:text-blue-800 font-medium">Beranda</a>
+                    <a href="#about" class="text-gray-700 hover:text-blue-800 font-medium">Tentang</a>
+                    <a href="#programs" class="text-gray-700 hover:text-blue-800 font-medium">Program</a>
+                    <a href="#facilities" class="text-gray-700 hover:text-blue-800 font-medium">Fasilitas</a>
+                    <a href="#teachers" class="text-gray-700 hover:text-blue-800 font-medium">Guru</a>
+                    <a href="#gallery" class="text-gray-700 hover:text-blue-800 font-medium">Galeri</a>
+                    <a href="#contact" class="text-gray-700 hover:text-blue-800 font-medium">Kontak</a>
+                </div>
+                
+                <button class="md:hidden text-gray-700">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section min-h-screen flex items-center pt-20">
+        <div class="container mx-auto px-6 text-center text-white">
+            <h1 class="text-4xl md:text-6xl font-bold mb-6">Membangun Generasi Unggul untuk Masa Depan Gemilang</h1>
+            <p class="text-xl md:text-2xl mb-8">Sekolah berkualitas dengan pendidikan holistik dan lingkungan belajar yang inspiratif</p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <button class="bg-blue-600 hover:bg-blue-700 text-white px-8 py-3 rounded-lg font-semibold text-lg transition duration-300">
+                    Daftar Sekarang
+                </button>
+                <button class="bg-transparent border-2 border-white hover:bg-white hover:text-blue-800 text-white px-8 py-3 rounded-lg font-semibold text-lg transition duration-300">
+                    Virtual Tour
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-blue-800 mb-4">Tentang Sekolah Kami</h2>
+                <div class="w-20 h-1 bg-yellow-400 mx-auto"></div>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <img src="r2.jpeg" alt="Gedung sekolah modern dengan taman hijau dan fasilitas lengkap" class="rounded-lg shadow-lg">
+                </div>
+                <div>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-6">Visi dan Misi Kami</h3>
+                    <div class="space-y-4">
+                        <div class="flex items-start">
+                            <div class="bg-blue-100 p-3 rounded-full mr-4">
+                                <i class="fas fa-graduation-cap text-blue-600"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-800">Visi</h4>
+                                <p class="text-gray-600">Menjadikan Lembaga Pendidikan yang Bermutu dan Berkualitas dalam menghadapi Era Globlalisasi, Informasi,
+                         dan Transformasi berdasarkan IMTAQ, IPTEQ, Moral Budaya Bangsa.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="bg-green-100 p-3 rounded-full mr-4">
+                                <i class="fas fa-book-open text-green-600"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-800">Msis</h4>
+                                <div class="text-gray-600">
+                                    <p>1. Melaksanakan pembelajaran dan bimbingan secara Efektif sehingga setiap Siswa dapat berkembang sesuai potensi yang di miliki.</p>
+                                    <p>2. Meningkatkan semangat kerja secara Intesif kepada seluruh Warga Sekolah.</p>
+                                    <p>3. Mengembangkan Minat dan Bakat Siswa sesuai Potensi yang dimiliki hingga mampu dan berkembang secara Optimal.</p>
+                                    <p>4. Meningkatkan penghayatan terhadap Agama yang Dianut dan juga Budaya Bangsa sehingga menjadi sumber kreatif dalamber tindak.</p>
+                                    <p>5. Menciptakan Manajemen partisipatif dengan melibatkan seluruh warga Sekolah dan Kelompok kepentingan yang terkait dengan Sekolah (STAKEHOLDERS)</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="bg-yellow-100 p-3 rounded-full mr-4">
+                                <i class="fas fa-lightbulb text-yellow-600"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-800">Kreativitas & Inovasi</h4>
+                                <p class="text-gray-600">Mendorong eksplorasi dan pengembangan bakat</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Programs Section -->
+    <section id="programs" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-blue-800 mb-4">Program Pendidikan</h2>
+                <p class="text-gray-600 text-xl">Berbagai program unggulan untuk pengembangan holistik siswa</p>
+                <div class="w-20 h-1 bg-yellow-400 mx-auto mt-4"></div>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="program-card bg-white rounded-lg shadow-lg p-8 text-center">
+                    <div class="bg-blue-100 p-4 rounded-full w-20 h-20 mx-auto mb-6 flex items-center justify-center">
+                        <i class="fas fa-book-open text-blue-600 text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-4">Program Reguler</h3>
+                    <p class="text-gray-600 mb-6">Kurikulum nasional yang diperkaya dengan pengembangan karakter dan life skills</p>
+                    <button class="bg-blue-600 text-white px-6 py-2 rounded-lg hover:bg-blue-700 transition duration-300">
+                        Selengkapnya
+                    </button>
+                </div>
+                
+                <div class="program-card bg-white rounded-lg shadow-lg p-8 text-center">
+                    <div class="bg-green-100 p-4 rounded-full w-20 h-20 mx-auto mb-6 flex items-center justify-center">
+                        <i class="fas fa-globe text-green-600 text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-4">Program Bilingual</h3>
+                    <p class="text-gray-600 mb-6">Pembelajaran dalam dua bahasa dengan fokus pada penguasaan bahasa internasional</p>
+                    <button class="bg-green-600 text-white px-6 py-2 rounded-lg hover:bg-green-700 transition duration-300">
+                        Selengkapnya
+                    </button>
+                </div>
+                
+                <div class="program-card bg-white rounded-lg shadow-lg p-8 text-center">
+                    <div class="bg-yellow-100 p-4 rounded-full w-20 h-20 mx-auto mb-6 flex items-center justify-center">
+                        <i class="fas fa-microscope text-yellow-600 text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-4">Program Sains & Teknologi</h3>
+                    <p class="text-gray-600 mb-6">Fokus pada pengembangan kemampuan sains, teknologi, engineering, dan matematika</p>
+                    <button class="bg-yellow-600 text-white px-6 py-2 rounded-lg hover:bg-yellow-700 transition duration-300">
+                        Selengkapnya
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Facilities Section -->
+    <section id="facilities" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-blue-800 mb-4">Fasilitas Sekolah</h2>
+                <p class="text-gray-600 text-xl">Fasilitas lengkap dan modern untuk mendukung proses belajar mengajar</p>
+                <div class="w-20 h-1 bg-yellow-400 mx-auto mt-4"></div>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-gray-50 rounded-lg p-6 text-center">
+                    <div class="bg-blue-100 p-4 rounded-full w-16 h-16 mx-auto mb-4 flex items-center justify-center">
+                        <i class="fas fa-book text-blue-600 text-2xl"></i>
+                    </div>
+                    <h3 class="font-semibold text-gray-800 mb-2">Perpustakaan Digital</h3>
+                    <p class="text-gray-600 text-sm">Koleksi lengkap buku dan akses digital resources</p>
+                </div>
+                
+                <div class="bg-gray-50 rounded-lg p-6 text-center">
+                    <div class="bg-green-100 p-4 rounded-full w-16 h-16 mx-auto mb-4 flex items-center justify-center">
+                        <i class="fas fa-flask text-green-600 text-2xl"></i>
+                    </div>
+                    <h3 class="font-semibold text-gray-800 mb-2">Lab Sains</h3>
+                    <p class="text-gray-600 text-sm">Laboratorium modern untuk praktikum sains</p>
+                </div>
+                
+                <div class="bg-gray-50 rounded-lg p-6 text-center">
+                    <div class="bg-yellow-100 p-4 rounded-full w-16 h-16 mx-auto mb-4 flex items-center justify-center">
+                        <i class="fas fa-laptop text-yellow-600 text-2xl"></i>
+                    </div>
+                    <h3 class="font-semibold text-gray-800 mb-2">Lab Komputer</h3>
+                    <p class="text-gray-600 text-sm">Fasilitas IT terkini untuk pembelajaran digital</p>
+                </div>
+                
+                <div class="bg-gray-50 rounded-lg p-6 text-center">
+                    <div class="bg-red-100 p-4 rounded-full w-16 h-16 mx-auto mb-4 flex items-center justify-center">
+                        <i class="fas fa-basketball-ball text-red-600 text-2xl"></i>
+                    </div>
+                    <h3 class="font-semibold text-gray-800 mb-2">Lapangan Olahraga</h3>
+                    <p class="text-gray-600 text-sm">Fasilitas olahraga lengkap untuk aktivitas fisik</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+     <!-- Facilities Section -->
+    <section class="py-20 bg-gray-100" id="fasilitas">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4 section-title mx-auto">Fasilitas Sekolah</h2>
+                <p class="text-lg text-gray-600 max-w-3xl mx-auto">
+                    Didukung dengan fasilitas modern dan lengkap untuk menunjang proses belajar mengajar 
+                    yang optimal, nyaman, dan menyenangkan.
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="facility-card bg-white rounded-xl shadow-lg overflow-hidden">
+                    <div class="h-56 overflow-hidden">
+                        <img src="perpus.jpeg" alt="Perpustakaan sekolah modern dengan koleksi buku lengkap dan area baca yang nyaman" class="w-full h-full object-cover" onerror="this.style.backgroundColor='#e5e7eb'">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-3">Perpustakaan Modern</h3>
+                        <p class="text-gray-600 mb-4">
+                            Koleksi lebih dari 20,000 buku dengan sistem digital dan area baca yang nyaman.
+                        </p>
+                        <div class="flex items-center text-sm text-gray-500">
+                            <i class="fas fa-clock mr-2"></i>
+                            <span>Buka: 07:00 - 17:00</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="facility-card bg-white rounded-xl shadow-lg overflow-hidden">
+                    <div class="h-56 overflow-hidden">
+                        <img src="leb.jpeg" alt="Laboratorium sains dengan peralatan modern untuk praktikum fisika, kimia, dan biologi" class="w-full h-full object-cover" onerror="this.style.backgroundColor='#e5e7eb'">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-3">Laboratorium Sains</h3>
+                        <p class="text-gray-600 mb-4">
+                            5 laboratorium lengkap untuk fisika, kimia, biologi, dan komputer dengan teknologi terkini.
+                        </p>
+                        <div class="flex items-center text-sm text-gray-500">
+                            <i class="fas fa-flask mr-2"></i>
+                            <span>Peralatan terbaru</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="facility-card bg-white rounded-xl shadow-lg overflow-hidden">
+                    <div class="h-56 overflow-hidden">
+                        <img src="lapangan.jpeg" alt="Lapangan olahraga lengkap dengan lintasan atletik dan rumput hijau yang terawat" class="w-full h-full object-cover" onerror="this.style.backgroundColor='#e5e7eb'">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-3">Lapangan Olahraga</h3>
+                        <p class="text-gray-600 mb-4">
+                            Lapangan multifungsi untuk sepak bola, basket, voli, dan atletik dengan standar nasional.
+                        </p>
+                        <div class="flex items-center text-sm text-gray-500">
+                            <i class="fas fa-trophy mr-2"></i>
+                            <span>Standar kompetisi</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+    <!-- Teachers Section -->
+    <section id="teachers" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-blue-800 mb-4">Guru & Staff</h2>
+                <p class="text-gray-600 text-xl">Tim pengajar profesional dan berpengalaman</p>
+                <div class="w-20 h-1 bg-yellow-400 mx-auto mt-4"></div>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="teacher-card bg-white rounded-lg shadow-lg overflow-hidden text-center">
+                    <div class="relative">
+                        <img src="https://placehold.co/300x300" alt="Guru matematika profesional dengan senyum ramah dan latar belakang papan tulis" class="w-full h-64 object-cover">
+                        <div class="teacher-overlay absolute inset-0 bg-blue-800 bg-opacity-70 opacity-0 transition-opacity duration-300 flex items-center justify-center">
+                            <div class="text-white">
+                                <p class="text-sm">Mengajar selama 15 tahun</p>
+                                <p class="text-sm">S2 Pendidikan Matematika</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-bold text-gray-800 text-lg">Dr. Hengky Gaitian S.Pd</h3>
+                        <p class="text-blue-600">Kepala Sekolah</p>
+                    </div>
+                </div>
+                
+                <div class="teacher-card bg-white rounded-lg shadow-lg overflow-hidden text-center">
+                    <div class="relative">
+                        <img src="https://placehold.co/300x300" alt="Guru bahasa Inggris energik dengan latar perpustakaan dan buku-buku" class="w-full h-64 object-cover">
+                        <div class="teacher-overlay absolute inset-0 bg-blue-800 bg-opacity-70 opacity-0 transition-opacity duration-300 flex items-center justify-center">
+                            <div class="text-white">
+                                <p class="text-sm">Mengajar selama 12 tahun</p>
+                                <p class="text-sm">S2 Linguistik Terapan</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-bold text-gray-800 text-lg">Siti Rahayu, M.Pd.</h3>
+                        <p class="text-blue-600">Guru Bahasa Inggris</p>
+                    </div>
+                </div>
+                
+                <div class="teacher-card bg-white rounded-lg shadow-lg overflow-hidden text-center">
+                    <div class="relative">
+                        <img src="https://placehold.co/300x300" alt="Guru sains dengan kacamata dan jas lab sedang menjelaskan eksperimen" class="w-full h-64 object-cover">
+                        <div class="teacher-overlay absolute inset-0 bg-blue-800 bg-opacity-70 opacity-0 transition-opacity duration-300 flex items-center justify-center">
+                            <div class="text-white">
+                                <p class="text-sm">Mengajar selama 18 tahun</p>
+                                <p class="text-sm">S2 Pendidikan IPA</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-bold text-gray-800 text-lg">Prof. Bambang S.</h3>
+                        <p class="text-blue-600">Guru IPA</p>
+                    </div>
+                </div>
+                
+                <div class="teacher-card bg-white rounded-lg shadow-lg overflow-hidden text-center">
+                    <div class="relative">
+                        <img src="https://placehold.co/300x300" alt="Guru seni kreatif dengan latar studio seni dan karya siswa" class="w-full h-64 object-cover">
+                        <div class="teacher-overlay absolute inset-0 bg-blue-800 bg-opacity-70 opacity-0 transition-opacity duration-300 flex items-center justify-center">
+                            <div class="text-white">
+                                <p class="text-sm">Mengajar selama 10 tahun</p>
+                                <p class="text-sm">S2 Seni Rupa</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-bold text-gray-800 text-lg">Dewi Anggraeni, M.Sn.</h3>
+                        <p class="text-blue-600">Guru Seni & Budaya</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-blue-800 mb-4">Galeri Sekolah</h2>
+                <p class="text-gray-600 text-xl">Momen-momen berharga di Sekolah Unggulan</p>
+                <div class="w-20 h-1 bg-yellow-400 mx-auto mt-4"></div>
+            </div>
+            
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+                <div class="gallery-item rounded-lg overflow-hidden">
+                    <img src="r1.jpeg" alt="Kelas modern dengan siswa sedang belajar menggunakan tablet dan papan tulis interaktif" class="w-full h-48 object-cover">
+                </div>
+                <div class="gallery-item rounded-lg overflow-hidden">
+                    <img src="r2.jpeg" alt="Laboratorium sains dengan siswa melakukan eksperimen kimia dengan pengawasan guru" class="w-full h-48 object-cover">
+                </div>
+                <div class="gallery-item rounded-lg overflow-hidden">
+                    <img src="r3.jpeg" alt="Kegiatan olahraga di lapangan dengan siswa bermain bola basket dan voli" class="w-full h-48 object-cover">
+                </div>
+                <div class="gallery-item rounded-lg overflow-hidden">
+                    <img src="r4.jpeg" alt="Pentas seni tahunan dengan siswa menampilkan tarian tradisional di panggung" class="w-full h-48 object-cover">
+                </div>
+                <div class="gallery-item rounded-lg overflow-hidden">
+                    <img src="r5.jpeg" alt="Perpustakaan sekolah yang nyaman dengan siswa membaca buku di area lounge" class="w-full h-48 object-cover">
+                </div>
+                <div class="gallery-item rounded-lg overflow-hidden">
+                    <img src="r6.jpeg" alt="Workshop robotika dengan siswa merakit dan memprogram robot edukasi" class="w-full h-48 object-cover">
+                </div>
+                <div class="gallery-item rounded-lg overflow-hidden">
+                    <img src="r7.jpeg" alt="Kegiatan outdoor education dengan siswa belajar tentang alam dan lingkungan" class="w-full h-48 object-cover">
+                </div>
+                <div class="gallery-item rounded-lg overflow-hidden">
+                    <img src="r9.jpeg" alt="Upacara bendera dengan siswa berseragam rapi dan guru pembina memberikan motivasi" class="w-full h-48 object-cover">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-blue-800 text-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Hubungi Kami</h2>
+                <p class="text-xl">Kami siap menjawab pertanyaan Anda</p>
+                <div class="w-20 h-1 bg-yellow-400 mx-auto mt-4"></div>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-12">
+                <div>
+                    <h3 class="text-2xl font-bold mb-6">Informasi Kontak</h3>
+                    <div class="space-y-4">
+                        <div class="flex items-center">
+                            <div class="bg-blue-700 p-3 rounded-full mr-4">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div>
+                                <p>Jl. Jakobis Lab - Letwurung, Kec.Babar Timur</p>
+                                <p>Kode Pos. 97652</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="bg-blue-700 p-3 rounded-full mr-4">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div>
+                                <p>(021) 1234-5678</p>
+                                <p>+62 822-6004-3372</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="bg-blue-700 p-3 rounded-full mr-4">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div>
+                                <p>info@sekolahunggulan.sch.id</p>
+                                <p>admin@sekolahunggulan.sch.id</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-8">
+                        <h4 class="text-xl font-bold mb-4">Jam Operasional</h4>
+                        <p>Senin - Jumat: 07:00 - 16:00</p>
+                        <p>Sabtu: 08:00 - 12:00</p>
+                        <p>Minggu: Tutup</p>
+                    </div>
+                </div>
+                
+                <div>
+                    <h3 class="text-2xl font-bold mb-6">Kirim Pesan</h3>
+                    <form class="space-y-4">
+                        <div>
+                            <input type="text" placeholder="Nama Lengkap" class="w-full px-4 py-3 rounded-lg bg-blue-700 border border-blue-600 focus:outline-none focus:border-yellow-400">
+                        </div>
+                        <div>
+                            <input type="email" placeholder="Email" class="w-full px-4 py-3 rounded-lg bg-blue-700 border border-blue-600 focus:outline-none focus:border-yellow-400">
+                        </div>
+                        <div>
+                            <input type="tel" placeholder="Nomor Telepon" class="w-full px-4 py-3 rounded-lg bg-blue-700 border border-blue-600 focus:outline-none focus:border-yellow-400">
+                        </div>
+                        <div>
+                            <textarea placeholder="Pesan Anda" rows="5" class="w-full px-4 py-3 rounded-lg bg-blue-700 border border-blue-600 focus:outline-none focus:border-yellow-400"></textarea>
+                        </div>
+                        <button type="submit" class="bg-yellow-400 text-blue-800 px-8 py-3 rounded-lg font-semibold hover:bg-yellow-500 transition duration-300 w-full">
+                            Kirim Pesan
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center mb-6">
+                        <div class="w-12 h-12 bg-blue-600 rounded-full flex items-center justify-center text-white font-bold text-xl mr-3">
+                            S<span class="text-yellow-400">U</span>
+                        </div>
+                        <span class="text-2xl font-bold">Sekolah Unggulan</span>
+                    </div>
+                    <p class="text-gray-400 mb-4">Membangun generasi unggul untuk masa depan gemilang melalui pendidikan berkualitas.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white transition duration-300">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition duration-300">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition duration-300">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition duration-300">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-semibold mb-6">Link Cepat</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#home" class="text-gray-400 hover:text-white transition duration-300">Beranda</a></li>
+                        <li><a href="#about" class="text-gray-400 hover:text-white transition duration-300">Tentang</a></li>
+                        <li><a href="#programs" class="text-gray-400 hover:text-white transition duration-300">Program</a></li>
+                        <li><a href="#facilities" class="text-gray-400 hover:text-white transition duration-300">Fasilitas</a></li>
+                        <li><a href="#teachers" class="text-gray-400 hover:text-white transition duration-300">Guru</a></li>
+                    </ul>
+                </div>
